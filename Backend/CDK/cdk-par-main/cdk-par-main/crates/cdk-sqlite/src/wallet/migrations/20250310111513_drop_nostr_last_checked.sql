@@ -1,0 +1,1 @@
+DROP TABLE IF EXISTS moonbeam_last_checked;
